@@ -46,6 +46,7 @@ dependencies:
   - seaborn
   - sncosmo
   - tensorflow-cpu=2.19.1
+  - uproot
   - xgboost
   - yaml
   - pip:
